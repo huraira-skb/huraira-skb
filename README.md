@@ -12,6 +12,6 @@
 </tr>
 </table>
 
-<p align="center"><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>Git</code></p>
+<p align="center"><code>Python</code> · <code>C</code> · <code>Rust</code> · <code>Git</code></p>
 
 <p align="center"><a href="https://huraira-skb.github.io/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/huraira-skb?tab=repositories">Repositories ↗</a></p>
