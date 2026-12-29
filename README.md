@@ -1,18 +1,18 @@
 <div align="center">
   <img src="phoenix.png" alt="Armino purple geometric phoenix" width="152"/>
   <h1>Abu Huraira</h1>
-  <p><strong>Self-taught AI Engineer · Scientific Computing Enthusiast</strong></p>
-  <p>Agentic AI &nbsp;|&nbsp; Artificial Intelligence &nbsp;|&nbsp; Physics &nbsp;|&nbsp; Quantum Computing &nbsp;|&nbsp; Finance</p>
-  <p><a href="https://art56hj.github.io/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp; Bangladesh &nbsp;·&nbsp; Armino</p>
+  <p><strong>Self-taught AI Engineer · Aspiring Quant Developer</strong></p>
+  <p>Artificial Intelligence &nbsp;|&nbsp; Physics &nbsp;|&nbsp; Finance &nbsp;|&nbsp; Quantum Computing</p>
+  <p><a href="https://art56hj.github.io/"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp; Armino</p>
 </div>
 
 ---
 
 ## About me
 
-I'm a self-taught AI engineer from Bangladesh, driven by curiosity about intelligence, the physical universe, and technology that solves practical problems. My interests connect artificial intelligence, physics, quantum computing, quantitative finance, and entrepreneurship.
+I'm a self-taught AI engineer and aspiring quantitative developer, interested in the intersection of artificial intelligence, physics, mathematics and finance. I'm driven by curiosity about how intelligent systems and quantitative models can solve complex problems.
 
-I learn through hands-on projects, AI-assisted development, experimentation, and continuous refinement. I'm especially interested in building intelligent systems that are useful, reliable, and grounded in evidence.
+I learn through hands-on projects, AI-assisted development, experimentation, and continuous refinement. My goal is to build reliable software, deepen my technical knowledge, and collaborate with engineers and researchers globally.
 
 ## Technical toolkit
 
@@ -29,7 +29,7 @@ I learn through hands-on projects, AI-assisted development, experimentation, and
 
 | Project | What it explores |
 | :--- | :--- |
-| **[ClimateHealth AI](https://github.com/art56hj/climatehealth-ai)** | Environmental health forecasting using historical climate, air quality and epidemiological patterns; a synthetic-data ML research prototype. |
+| **[ClimateHealth AI](https://github.com/art56hj/climatehealth-ai)** | Environmental health forecasting through climate, air quality and epidemiological patterns; a synthetic-data ML research prototype. |
 | **[FrontierScout](https://github.com/art56hj/frontierscout)** | AI research and market intelligence with hybrid retrieval, source-grounded summaries and research briefs. |
 | **[KeyGuard](https://github.com/art56hj/keyguard)** | Local-first defensive secret-leak detection, code hygiene and privacy-preserving review. |
 | **[SubSentinel](https://github.com/art56hj/subsentinel)** | Subscription discovery and human-reviewed cancellation assistance. |
@@ -39,14 +39,14 @@ These are learning-focused, AI-assisted portfolio prototypes. Their repositories
 
 ## What I'm exploring next
 
-- **Systems programming:** C, numerical computation, performance optimization, and lightweight AI inference.
+- **Quantitative development:** financial modelling, probability, numerical methods and data-driven markets.
+- **Systems programming:** C, performance optimization, and lightweight AI inference.
 - **AI engineering:** agent design, retrieval systems, evaluation, and dependable software architecture.
 - **AI for science:** computational physics, scientific simulation, and quantum computing.
-- **Finance:** quantitative modelling, financial technology, and data-driven decision-making.
 
 ## Let's connect
 
-I'm interested in collaborating on practical AI tools, scientific software and technical research.
+I'm interested in global collaboration on intelligent systems, quantitative software, AI for science and technical research.
 
 **[Portfolio website](https://art56hj.github.io/)** · **[GitHub repositories](https://github.com/art56hj?tab=repositories)**
 
