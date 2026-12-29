@@ -6,7 +6,7 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><strong>Artificial Intelligence</strong><br/><sub>Agents and machine learning</sub></td>
+<td align="center" width="33%"><strong>AI Engineering</strong><br/><sub>AI agents and LLM applications</sub></td>
 <td align="center" width="33%"><strong>Quantum Mechanics</strong><br/><sub>Quantum systems and physics</sub></td>
 <td align="center" width="33%"><strong>Quantitative Finance</strong><br/><sub>Probability and financial models</sub></td>
 </tr>
