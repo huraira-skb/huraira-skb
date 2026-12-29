@@ -6,9 +6,9 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%"><strong>AI Engineering</strong><br/><sub>AI agents and LLM applications</sub></td>
-<td align="center" width="33%"><strong>Quantum Mechanics</strong><br/><sub>Quantum systems and physics</sub></td>
-<td align="center" width="33%"><strong>Quantitative Finance</strong><br/><sub>Probability and financial models</sub></td>
+<td align="center" width="33%"><strong>AI Engineering</strong><br/><sub>Agentic AI systems<br/>LLM applications</sub></td>
+<td align="center" width="33%"><strong>Quantum Computing</strong><br/><sub>Quantum systems<br/>Quantum physics</sub></td>
+<td align="center" width="33%"><strong>Quantitative Finance</strong><br/><sub>Financial modelling<br/>Probability and statistics</sub></td>
 </tr>
 </table>
 
