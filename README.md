@@ -15,3 +15,5 @@
 <p align="center"><code>Python</code> · <code>C</code> · <code>Rust</code> · <code>Git</code></p>
 
 <p align="center"><a href="https://huraira-skb.github.io/">Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/huraira-skb?tab=repositories">Repositories ↗</a></p>
+
+<p align="center"><strong>Featured project:</strong> <a href="https://github.com/huraira-skb/physengine-ai">PhysEngine AI</a><br/><sub>C17 · Scientific computing · AI agents</sub></p>
